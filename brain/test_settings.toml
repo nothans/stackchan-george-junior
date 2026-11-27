@@ -1,0 +1,24 @@
+# The settings test_brain.py runs with, so the tests give the same answer on every machine
+# whatever brain.local.toml says. George Junior's own, with the TV set up so JARVIS is tested too.
+
+[names]
+robot = "George Junior"
+kid = "George"
+gift_from = "Mister Roy"
+meet_kid = "Nice to meet you, George! We have the same name!"
+where_am_i = "I'm right here at home!"
+tv_greeting = "Hey George Jr."
+robot_heard = ["george junior", "george jr", "hey george junior", "junior"]
+kid_heard = ["my name is george", "i'm george", "i am george", "george"]
+
+[listen]
+port = 8737
+vosk_model = "~/stackchan/vosk-model-small-en-us-0.15"
+
+[weather]
+latitude = 35.68
+longitude = 139.69
+units = "fahrenheit"
+
+[cable82]
+url = "http://tv.example:1982"

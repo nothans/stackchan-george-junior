@@ -1,0 +1,6 @@
+# These run on Linux (the Docker build, the Pi); keep LF line endings on Windows checkouts
+*.sh text eol=lf
+*.py text eol=lf
+*.service text eol=lf
+*.toml text eol=lf
+firmware/src/** text eol=lf

@@ -1,0 +1,17 @@
+# deploy.sh fills in @USER@, @HOME@, and @UV@ for the Pi's SSH user, then installs this as
+# /etc/systemd/system/stackchan-brain.service
+[Unit]
+Description=StackChan brain (listening, voices, faces, moods) for the StackChan robot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=@USER@
+WorkingDirectory=@HOME@/stackchan
+Environment=PYTHONUNBUFFERED=1
+ExecStart=@UV@ run --script @HOME@/stackchan/stackchan_brain.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

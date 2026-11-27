@@ -1,0 +1,13 @@
+# Your house's settings (names, location, the Pi's address)
+*.local.toml
+
+# M5Stack's source, cloned here to build, and the build output
+StackChan/
+firmware/build-out/
+
+# Flash backups hold the Wi-Fi password once the robot knows it
+*.bin
+
+__pycache__/
+.pytest_cache/
+*.wav

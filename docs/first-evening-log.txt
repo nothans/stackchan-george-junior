@@ -1,0 +1,975 @@
+# George Junior's brain log, 2026-11-25, 21:09 to 22:20 (journalctl -u stackchan-brain -o cat).
+# Rendering progress and raw robot events are filtered out; the robot's address, our state, and the Pi's user name are redacted.
+# Each "listening for StackChan on port 8737" is the service starting, almost always a new version going out.
+
+21:09:39 listening for StackChan on port 8737
+21:11:34 listening for StackChan on port 8737
+21:13:07 robot connected
+21:13:07 hello: {"device":"stackchan","mic_rate":24000,"speaker_rate":24000}
+21:13:07 say (cute): Hello! I'm awake.
+21:13:11 heard "alive" -> alive
+21:13:12 say (robot): Power surge. Systems online.
+21:13:18 say (cute): It's alive! It's alive!
+21:13:36 listening for StackChan on port 8737
+21:13:37 robot connected
+21:13:37 hello: {"device":"stackchan","mic_rate":24000,"speaker_rate":24000}
+21:13:37 say (cute): Hello! I'm awake.
+21:13:43 heard "ha ha" -> laughing
+21:13:43 say (cute): Ha ha ha ha!
+21:13:49 heard "cheer lights" -> cheerlights
+21:13:49 CheerLights is cyan (#00ffff)
+21:13:49 say (robot): CheerLights is cyan.
+21:14:13 heard "ha" -> -
+21:14:22 heard "good" -> -
+21:14:25 heard "it's alive" -> alive
+21:14:26 say (robot): Power surge. Systems online.
+21:14:32 say (cute): It's alive! It's alive!
+21:14:43 heard "ha ha cheer yay" -> laughing
+21:14:43 say (cute): Ha ha ha ha!
+21:14:47 heard "in" -> -
+21:14:52 heard "bored" -> bored
+21:14:52 say (cute): So... boring...
+21:15:12 heard "ha" -> -
+21:15:21 heard "in" -> -
+21:15:32 heard "hello" -> neutral
+21:15:32 say (cute): Hi George!
+21:15:43 heard "happy" -> happy
+21:15:43 say (cute): Yay! I'm so happy!
+21:16:05 heard "ha" -> -
+21:16:16 heard "in" -> -
+21:16:46 listening for StackChan on port 8737
+21:16:48 robot connected
+21:16:48 hello: {"device":"stackchan","mic_rate":24000,"speaker_rate":24000}
+21:16:48 say (cute): Hello! I'm awake.
+21:16:57 heard "like to" -> -
+21:16:58 heard "doing" -> -
+21:17:01 heard "like how grumpy" -> angry
+21:17:01 say (cute): Grrr! I'm so mad!
+21:17:25 listening for StackChan on port 8737
+21:17:28 robot connected
+21:17:28 hello: {"device":"stackchan","mic_rate":24000,"speaker_rate":24000}
+21:17:28 say (cute): Hello! I'm awake.
+21:17:36 heard "how are you" -> q-how-are-you
+21:17:36 say (cute): I'm great! Thanks for asking!
+21:17:53 heard "like" -> -
+21:18:08 heard "hello" -> neutral
+21:18:08 say (cute): Hi George!
+21:18:11 heard "ha" -> -
+21:18:18 heard "is can laugh what are where" -> laughing
+21:18:18 say (cute): Ha ha ha ha!
+21:18:24 heard "i" -> -
+21:18:25 heard "are you" -> -
+21:18:29 heard "are  like" -> -
+21:18:31 heard "you" -> -
+21:18:37 listening for StackChan on port 8737
+21:18:39 robot connected
+21:18:39 hello: {"device":"stackchan","mic_rate":24000,"speaker_rate":24000}
+21:18:39 say (cute): Hello! I'm awake.
+21:19:12 listening for StackChan on port 8737
+21:19:14 robot connected
+21:19:14 hello: {"device":"stackchan","mic_rate":24000,"speaker_rate":24000}
+21:19:14 say (cute): Hello! I'm awake.
+21:19:20 heard "what's your name" -> q-name
+21:19:20 say (cute): I'm George Junior! What's your name?
+21:19:25 heard "george" -> q-george
+21:19:25 say (cute): Nice to meet you, George! We have the same name!
+21:19:46 heard "your like me" -> -
+21:19:47 heard "mad" (with the last few: "your like me mad") -> angry
+21:19:47 say (cute): Grrr! I'm so mad!
+21:20:02 listening for StackChan on port 8737
+21:20:04 robot connected
+21:20:04 hello: {"device":"stackchan","mic_rate":24000,"speaker_rate":24000}
+21:20:04 say (cute): Hello! I'm awake.
+21:20:10 heard "what is your name" -> q-name
+21:20:10 say (cute): I'm George Junior! What's your name?
+21:20:21 heard "can" -> -
+21:20:26 heard "dance boring" -> bored
+21:20:26 say (cute): So... boring...
+21:20:35 heard "dance" -> q-dance
+21:20:35 say (cute): Watch this!
+21:20:39 say (cute): Ta da!
+21:20:46 listening for StackChan on port 8737
+21:20:49 robot connected
+21:20:49 hello: {"device":"stackchan","mic_rate":24000,"speaker_rate":24000}
+21:20:49 say (cute): Hello! I'm awake.
+21:20:53 heard "what is" -> -
+21:21:02 heard "like what is what" -> -
+21:21:05 heard "like where" (with the last few: "like what is what like where") -> -
+21:21:11 heard "ha" -> -
+21:21:13 heard "what are" (with the last few: "ha what are") -> -
+21:22:01 heard "can" -> -
+21:22:03 heard "ha kettle" (with the last few: "can ha kettle") -> steaming
+21:22:03 say (cute): Hmph! I'm steaming!
+21:22:23 heard "george" -> q-george
+21:22:23 say (cute): Nice to meet you, George! We have the same name!
+21:22:35 heard "where" -> -
+21:22:45 heard "how like hi in love" -> in-love
+21:22:45 say (cute): Aww, I love you!
+21:22:59 heard "can ha" -> -
+21:23:02 heard "hi" -> neutral
+21:23:02 say (cute): Hi George!
+21:23:08 heard "how" -> -
+21:23:20 heard "sleepy" -> bored
+21:23:20 say (cute): So... boring...
+21:23:27 heard "my bye" -> goodnight
+21:23:27 say (cute): Good night!
+21:23:45 heard "is your name" -> q-name
+21:23:45 say (cute): I'm George Junior! What's your name?
+21:23:53 heard "george" -> q-george
+21:23:53 say (cute): Nice to meet you, George! We have the same name!
+21:24:39 listening for StackChan on port 8737
+21:24:41 robot connected
+21:24:41 hello: {"device":"stackchan","mic_rate":24000,"speaker_rate":24000}
+21:24:41 say (cute): Hello! I'm awake.
+21:24:46 heard "what's the weather" -> q-weather
+21:24:46 weather lookup failed: [Errno 2] No such file or directory: '/home/[user]/stackchan/brain.toml'
+21:24:50 heard "weather" -> q-weather
+21:24:59 listening for StackChan on port 8737
+21:25:00 robot connected
+21:25:00 hello: {"device":"stackchan","mic_rate":24000,"speaker_rate":24000}
+21:25:00 say (cute): Hello! I'm awake.
+21:25:04 heard "party" -> q-dance-party
+21:25:04 say (cute): Dance party!
+21:25:14 say (cute): Woo hoo!
+21:25:19 heard "what's the weather" -> q-weather
+21:25:24 heard "night" -> -
+21:25:26 heard "weather" (with the last few: "night weather") -> q-weather
+21:25:26 say (cute, live): It's 39 degrees and cloudy.
+21:25:33 heard "are you" -> -
+21:25:34 heard "where hi" (with the last few: "are you where hi") -> neutral
+21:25:34 say (cute): Hi George!
+21:25:47 heard "junior time" -> q-time
+21:25:51 heard "what's the time" -> q-time
+21:25:56 heard "what time is it" -> q-time
+21:26:03 listening for StackChan on port 8737
+21:26:05 robot connected
+21:26:05 hello: {"device":"stackchan","mic_rate":24000,"speaker_rate":24000}
+21:26:05 say (cute): Hello! I'm awake.
+21:26:09 heard "time" -> q-time
+21:26:14 heard "what time is it" -> q-time
+21:26:24 say (cute, live): It's 9:26. Almost bedtime!
+21:26:33 listening for StackChan on port 8737
+21:26:36 robot connected
+21:26:36 hello: {"device":"stackchan","mic_rate":24000,"speaker_rate":24000}
+21:26:36 say (cute): Hello! I'm awake.
+21:26:41 heard "to wake up" -> wake-up
+21:26:41 say (cute): I'm already awake!
+21:26:48 heard "good evening" -> good-evening
+21:26:48 say (cute): Good evening, George!
+21:26:51 say (cute): Silly, it's nighttime!
+21:27:24 heard "from" -> -
+21:27:26 heard "are you from" (with the last few: "from are you from") -> q-where-from
+21:27:26 say (cute): I'm from Japan! That's where StackChan was born. Now I live here with George!
+21:27:33 heard "where are you" -> -
+21:27:48 heard "the love me" -> q-friend
+21:27:48 say (cute): You're my best friend!
+21:28:02 heard "dance party" -> q-dance-party
+21:28:02 say (cute): Dance party!
+21:28:12 say (cute): Woo hoo!
+21:28:19 listening for StackChan on port 8737
+21:28:21 robot connected
+21:28:21 hello: {"device":"stackchan","mic_rate":24000,"speaker_rate":24000}
+21:28:21 say (cute): Hello! I'm awake.
+21:28:28 heard "where are you" -> q-where-are-you
+21:28:28 say (cute): I'm in [our state]!
+21:28:32 heard "where are you from" -> q-where-from
+21:28:32 say (cute): I'm from Japan! That's where StackChan was born. Now I live here with George!
+21:28:50 heard "who angry" -> angry
+21:28:50 say (cute): Grrr! I'm so mad!
+21:29:17 heard "what's the" -> -
+21:29:21 heard "where where where funny" -> laughing
+21:29:21 say (cute): Ha ha ha ha!
+21:29:38 heard "what's the weather" -> q-weather
+21:29:42 heard "what's the weather" -> q-weather
+21:29:42 already doing q-weather; ignoring the repeat
+21:29:48 heard "name" -> -
+21:29:52 say (cute, live): It's 32 degrees and cloudy. Brrr! Wear a coat!
+21:30:00 heard "the are" -> -
+21:30:18 listening for StackChan on port 8737
+21:30:21 robot connected
+21:30:21 hello: {"device":"stackchan","mic_rate":24000,"speaker_rate":24000}
+21:30:21 say (cute): Hello! I'm awake.
+21:30:45 heard "time" -> q-time
+21:30:45 say (cute): It's 9:30.
+21:30:46 say (cute): Almost bedtime!
+21:30:52 heard "is dance" -> q-dance
+21:30:52 say (cute): Watch this!
+21:30:56 say (cute): Ta da!
+21:31:14 heard "wake up" -> wake-up
+21:31:14 say (cute): I'm already awake!
+21:31:46 heard "you" -> -
+21:32:25 heard "are where" -> -
+21:32:28 heard "like hello" -> neutral
+21:32:28 say (cute): Hi George!
+21:33:38 listening for StackChan on port 8737
+21:33:41 robot connected
+21:33:41 hello: {"device":"stackchan","mic_rate":24000,"speaker_rate":24000}
+21:33:41 say (cute): Hello! I'm awake.
+21:34:11 idle: bored
+21:34:11 say (cute): Hmmm...
+21:34:17 heard "what time is it" -> q-time
+21:34:21 say (cute, live): It's 9:34.
+21:34:22 say (cute): Almost bedtime!
+21:34:53 idle: bored
+21:34:53 say (cute): Hmmm...
+21:35:23 idle: falling asleep
+21:35:23 say (cute): Yawn...
+21:35:29 noise woke it (level 0.647, room 0.009)
+21:35:31 say (cute): Yawn...
+21:35:31 say (cute): I'm awake! Good night, George!
+21:36:03 idle: bored
+21:36:03 say (cute): Hmmm...
+21:36:09 heard "the dance" -> q-dance
+21:36:09 say (cute): Watch this!
+21:36:12 say (cute): Ta da!
+21:36:32 heard "ha can time" -> q-time
+21:36:35 heard "like" -> -
+21:36:36 say (cute, live): It's 9:36.
+21:36:37 say (cute): Almost bedtime!
+21:36:50 heard "it's alive" -> alive
+21:36:51 say (robot): Power surge. Systems online.
+21:36:57 say (cute): It's alive! It's alive!
+21:37:06 heard "cheer lights color" -> cheerlights
+21:37:07 CheerLights is cyan (#00ffff)
+21:37:07 say (robot): CheerLights is cyan.
+21:37:39 idle: bored
+21:37:39 say (cute): Hmmm...
+21:38:09 idle: falling asleep
+21:38:09 say (cute): Yawn...
+21:38:23 noise woke it (level 0.216, room 0.010)
+21:38:25 say (cute): Yawn...
+21:38:25 say (cute): I'm awake! Good night, George!
+21:38:43 heard "hi" -> neutral
+21:38:43 say (cute): Hi George!
+21:38:47 heard "bye bye wow" -> goodnight
+21:38:47 say (cute): Good night!
+21:39:21 noise woke it (level 0.201, room 0.010)
+21:39:22 say (cute): Yawn...
+21:39:23 say (cute): I'm awake! Good night, George!
+21:39:28 heard "junior" -> -
+21:39:32 heard "love you" -> in-love
+21:39:32 say (cute): Aww, I love you!
+21:40:04 idle: bored
+21:40:04 say (cute): Hmmm...
+21:40:29 heard "love me" -> q-friend
+21:40:29 say (cute): You're my best friend!
+21:41:01 idle: bored
+21:41:01 say (cute): Hmmm...
+21:41:31 idle: falling asleep
+21:41:31 say (cute): Yawn...
+21:41:38 noise woke it (level 0.073, room 0.009)
+21:41:40 say (cute): Yawn...
+21:41:40 say (cute): I'm awake! Good night, George!
+21:42:13 idle: bored
+21:42:13 say (cute): Hmmm...
+21:42:39 second robot connection; replacing the first
+21:42:39 robot connected
+21:42:39 hello: {"device":"stackchan","mic_rate":24000,"speaker_rate":24000}
+21:42:39 robot disconnected
+21:42:39 say (cute): Hello! I'm awake.
+21:42:44 listening for StackChan on port 8737
+21:42:46 robot connected
+21:42:46 hello: {"device":"stackchan","mic_rate":24000,"speaker_rate":24000}
+21:42:46 say (cute): Hello! I'm awake.
+21:42:50 touch: press
+21:42:51 touch: press
+21:42:51 already doing touch-boop; ignoring the repeat
+21:42:51 touch: swipe_backward
+21:42:55 touch: press
+21:42:55 say (cute): Boop!
+21:42:55 touch: press
+21:42:55 already doing touch-boop; ignoring the repeat
+21:42:56 touch: press
+21:42:56 already doing touch-boop; ignoring the repeat
+21:42:57 touch: press
+21:42:57 already doing touch-boop; ignoring the repeat
+21:42:58 touch: press
+21:42:58 already doing touch-boop; ignoring the repeat
+21:42:58 touch: press
+21:42:58 already doing touch-boop; ignoring the repeat
+21:42:59 touch: press
+21:42:59 say (cute): Boop!
+21:43:01 touch: press
+21:43:01 already doing touch-boop; ignoring the repeat
+21:43:02 touch: press
+21:43:02 already doing touch-boop; ignoring the repeat
+21:43:02 touch: swipe_forward
+21:43:02 touch: press
+21:43:02 say (cute): Boop!
+21:43:04 touch: press
+21:43:04 already doing touch-boop; ignoring the repeat
+21:43:04 touch: press
+21:43:04 already doing touch-boop; ignoring the repeat
+21:43:05 touch: press
+21:43:05 already doing touch-boop; ignoring the repeat
+21:43:05 touch: swipe_backward
+21:43:07 say (cute): That feels nice!
+21:43:08 engagement 0 -> 20
+21:43:09 battery 100%
+21:43:14 listening for StackChan on port 8737
+21:43:17 robot connected
+21:43:17 hello: {"device":"stackchan","mic_rate":24000,"speaker_rate":24000}
+21:43:17 touch: press
+21:43:17 say (cute): Hello! I'm awake.
+21:43:17 say (cute): Boop!
+21:43:18 touch: press
+21:43:18 already doing touch-boop; ignoring the repeat
+21:43:19 touch: press
+21:43:19 already doing touch-boop; ignoring the repeat
+21:43:19 touch: press
+21:43:19 already doing touch-boop; ignoring the repeat
+21:43:20 touch: press
+21:43:20 already doing touch-boop; ignoring the repeat
+21:43:20 touch: press
+21:43:20 already doing touch-boop; ignoring the repeat
+21:43:21 touch: press
+21:43:21 already doing touch-boop; ignoring the repeat
+21:43:21 touch: press
+21:43:21 already doing touch-boop; ignoring the repeat
+21:43:21 touch: swipe_backward
+21:43:22 touch: press
+21:43:22 say (cute): Boop!
+21:43:23 touch: press
+21:43:23 already doing touch-boop; ignoring the repeat
+21:43:23 touch: swipe_forward
+21:43:23 touch: press
+21:43:23 say (cute): Boop!
+21:43:24 touch: press
+21:43:24 already doing touch-boop; ignoring the repeat
+21:43:24 touch: swipe_forward
+21:43:25 say (cute): That feels nice!
+21:43:26 engagement 0 -> 20
+21:43:28 touch: press
+21:43:28 say (cute): Boop!
+21:43:28 touch: swipe_forward
+21:43:29 say (cute): That feels nice!
+21:43:30 engagement 20 -> 40
+21:43:32 touch: press
+21:43:32 say (cute): Boop!
+21:43:35 touch: press
+21:43:35 already doing touch-boop; ignoring the repeat
+21:43:36 touch: press
+21:43:36 already doing touch-boop; ignoring the repeat
+21:43:37 touch: press
+21:43:37 say (cute): Boop!
+21:43:38 touch: press
+21:43:38 already doing touch-boop; ignoring the repeat
+21:43:38 touch: press
+21:43:38 already doing touch-boop; ignoring the repeat
+21:43:39 touch: press
+21:43:39 already doing touch-boop; ignoring the repeat
+21:43:39 battery 100%
+21:43:39 touch: press
+21:43:39 already doing touch-boop; ignoring the repeat
+21:43:57 listening for StackChan on port 8737
+21:44:00 robot connected
+21:44:00 hello: {"device":"stackchan","mic_rate":24000,"speaker_rate":24000}
+21:44:00 say (cute): Hello! I'm awake.
+21:44:02 touch: press
+21:44:02 say (cute): Boop!
+21:44:03 touch: press
+21:44:03 already doing touch-boop; ignoring the repeat
+21:44:03 touch: press
+21:44:04 already doing touch-boop; ignoring the repeat
+21:44:04 touch: press
+21:44:05 already doing touch-boop; ignoring the repeat
+21:44:05 touch: press
+21:44:05 already doing touch-boop; ignoring the repeat
+21:44:05 touch: press
+21:44:06 already doing touch-boop; ignoring the repeat
+21:44:06 touch: press
+21:44:07 already doing touch-boop; ignoring the repeat
+21:44:07 touch: press
+21:44:07 say (cute): Boop!
+21:44:08 touch: press
+21:44:08 already doing touch-boop; ignoring the repeat
+21:44:09 battery 100%
+21:44:10 touch: press
+21:44:11 touch: press
+21:44:11 already doing touch-boop; ignoring the repeat
+21:44:11 touch: press
+21:44:11 already doing touch-boop; ignoring the repeat
+21:44:12 touch: press
+21:44:12 say (cute): Boop!
+21:44:12 touch: press
+21:44:13 already doing touch-boop; ignoring the repeat
+21:44:13 touch: press
+21:44:14 already doing touch-boop; ignoring the repeat
+21:44:14 touch: press
+21:44:14 already doing touch-boop; ignoring the repeat
+21:44:14 touch: press
+21:44:14 touch: swipe_backward
+21:44:15 touch: press
+21:44:16 say (cute): That feels nice!
+21:44:17 engagement 0 -> 20
+21:44:21 touch: press
+21:44:21 touch: press
+21:44:22 touch: press
+21:44:23 touch: press
+21:44:23 touch: swipe_backward
+21:44:24 say (cute): That feels nice!
+21:44:26 engagement 20 -> 40
+21:44:35 heard "love love you" -> in-love
+21:44:35 say (cute): Aww, I love you!
+21:44:37 engagement 40 -> 60
+21:44:43 touch: press
+21:44:43 say (cute): Boop!
+21:44:43 touch: press
+21:44:44 already doing touch-boop; ignoring the repeat
+21:44:44 touch: press
+21:44:45 already doing touch-boop; ignoring the repeat
+21:44:45 touch: press
+21:44:45 already doing touch-boop; ignoring the repeat
+21:44:45 touch: press
+21:44:46 already doing touch-boop; ignoring the repeat
+21:44:46 touch: press
+21:44:46 touch: press
+21:44:46 already doing touch-boop; ignoring the repeat
+21:44:47 touch: press
+21:44:47 touch: press
+21:44:47 already doing touch-boop; ignoring the repeat
+21:44:48 touch: press
+21:44:48 say (cute): Boop!
+21:44:48 touch: press
+21:44:48 touch: swipe_forward
+21:44:49 touch: press
+21:44:50 say (cute): That feels nice!
+21:44:51 engagement 60 -> 80
+21:44:54 touch: press
+21:44:54 touch: swipe_forward
+21:44:54 already doing touch-pet; ignoring the repeat
+21:44:55 touch: press
+21:44:55 touch: swipe_forward
+21:44:55 already doing touch-pet; ignoring the repeat
+21:44:55 touch: press
+21:44:56 touch: press
+21:44:56 touch: swipe_forward
+21:44:56 already doing touch-pet; ignoring the repeat
+21:44:56 touch: press
+21:44:56 touch: swipe_forward
+21:44:56 already doing touch-pet; ignoring the repeat
+21:44:56 touch: press
+21:44:57 touch: swipe_forward
+21:44:57 already doing touch-pet; ignoring the repeat
+21:44:57 touch: press
+21:44:58 say (cute): Boop!
+21:44:58 touch: press
+21:44:58 already doing touch-boop; ignoring the repeat
+21:44:58 touch: press
+21:44:59 touch: swipe_forward
+21:45:00 say (cute): That feels nice!
+21:45:01 engagement 80 -> 100
+21:45:03 say (cute): I'm full of love!
+21:45:04 say (cute): Dance party!
+21:45:12 touch: press
+21:45:12 touch: swipe_backward
+21:45:12 already doing touch-pet; ignoring the repeat
+21:46:04 say (cute): Woo hoo!
+21:46:09 battery 100% charging
+21:46:09 say (cute): Ahh, that feels good! Thanks for charging me!
+21:46:21 heard "charge" -> q-battery
+21:46:21 say (cute): I'm charging!
+21:46:21 say (cute): My battery is at 100 percent.
+21:46:32 listening for StackChan on port 8737
+21:46:34 robot connected
+21:46:34 hello: {"device":"stackchan","mic_rate":24000,"speaker_rate":24000}
+21:46:34 say (cute): Hello! I'm awake.
+21:46:39 battery 100% charging
+21:46:45 heard "what time is did" -> q-time
+21:46:45 say (cute): It's 9:46.
+21:46:46 say (cute): Almost bedtime!
+21:46:54 touch: press
+21:46:55 say (cute): Boop!
+21:46:57 touch: press
+21:46:57 touch: swipe_forward
+21:46:59 say (cute): That feels nice!
+21:47:00 engagement 0 -> 20
+21:47:05 touch: press
+21:47:05 touch: swipe_forward
+21:47:05 already doing touch-pet; ignoring the repeat
+21:47:06 touch: press
+21:47:06 touch: swipe_forward
+21:47:08 say (cute): That feels nice!
+21:47:09 engagement 20 -> 40
+21:47:14 touch: press
+21:47:15 touch: press
+21:47:15 touch: swipe_forward
+21:47:16 say (cute): That feels nice!
+21:47:17 engagement 40 -> 60
+21:47:18 touch: press
+21:47:18 touch: swipe_forward
+21:47:18 already doing touch-pet; ignoring the repeat
+21:47:19 touch: press
+21:47:19 touch: swipe_forward
+21:47:19 already doing touch-pet; ignoring the repeat
+21:47:20 touch: press
+21:47:20 touch: swipe_forward
+21:47:20 already doing touch-pet; ignoring the repeat
+21:47:21 touch: press
+21:47:22 touch: press
+21:47:22 touch: swipe_forward
+21:47:22 already doing touch-pet; ignoring the repeat
+21:47:23 touch: press
+21:47:23 touch: swipe_forward
+21:47:23 already doing touch-pet; ignoring the repeat
+21:47:23 touch: press
+21:47:23 touch: swipe_forward
+21:47:25 say (cute): That feels nice!
+21:47:26 engagement 60 -> 80
+21:47:27 touch: press
+21:47:28 touch: press
+21:47:28 touch: swipe_forward
+21:47:28 already doing touch-pet; ignoring the repeat
+21:47:29 touch: press
+21:47:29 touch: swipe_forward
+21:47:29 already doing touch-pet; ignoring the repeat
+21:47:29 touch: press
+21:47:29 touch: swipe_forward
+21:47:29 already doing touch-pet; ignoring the repeat
+21:47:30 touch: press
+21:47:30 touch: swipe_forward
+21:47:30 already doing touch-pet; ignoring the repeat
+21:47:30 touch: press
+21:47:31 touch: swipe_forward
+21:47:31 already doing touch-pet; ignoring the repeat
+21:47:31 touch: press
+21:47:31 touch: swipe_forward
+21:47:31 already doing touch-pet; ignoring the repeat
+21:47:31 touch: press
+21:47:32 touch: swipe_forward
+21:47:32 already doing touch-pet; ignoring the repeat
+21:47:32 touch: press
+21:47:32 touch: swipe_forward
+21:47:33 touch: press
+21:47:33 touch: swipe_forward
+21:47:33 already doing touch-pet; ignoring the repeat
+21:47:33 say (cute): That feels nice!
+21:47:35 engagement 80 -> 100
+21:47:37 say (cute): I'm full of love!
+21:47:39 battery 100%
+21:47:53 say (cute): That was epic!
+21:48:03 heard "smile" -> happy
+21:48:03 say (cute): Yay! I'm so happy!
+21:48:05 engagement 0 -> 20
+21:48:12 heard "battery" -> q-battery
+21:48:12 say (cute): My battery is at 100 percent.
+21:48:14 say (cute): I feel great!
+21:48:45 idle: bored
+21:48:45 say (cute): Hmmm...
+21:49:15 idle: falling asleep
+21:49:15 say (cute): Yawn...
+21:49:30 touch: press
+21:49:31 touch: swipe_backward
+21:49:33 say (cute): That feels nice!
+21:49:34 engagement 0 -> 20
+21:50:06 idle: bored
+21:50:06 say (cute): Hmmm...
+21:50:26 touch: press
+21:50:26 touch: swipe_forward
+21:50:27 say (cute): That feels nice!
+21:50:28 engagement 0 -> 20
+21:50:37 heard "me" -> -
+21:50:42 touch: press
+21:50:42 heard "you" -> -
+21:50:43 say (cute): Boop!
+21:50:43 touch: press
+21:50:43 already doing touch-boop; ignoring the repeat
+21:50:44 touch: swipe_forward
+21:50:44 touch: press
+21:50:45 touch: press
+21:50:45 say (cute): That feels nice!
+21:50:45 touch: press
+21:50:46 touch: swipe_forward
+21:50:46 already doing touch-pet; ignoring the repeat
+21:50:46 touch: press
+21:50:46 touch: press
+21:50:47 touch: swipe_backward
+21:50:47 already doing touch-pet; ignoring the repeat
+21:50:48 touch: press
+21:50:48 touch: swipe_forward
+21:50:48 already doing touch-pet; ignoring the repeat
+21:50:49 touch: press
+21:52:39 engagement 20 -> 40
+21:52:44 touch: press
+21:52:45 touch: swipe_forward
+21:52:45 already doing touch-pet; ignoring the repeat
+21:52:46 touch: press
+21:52:46 touch: swipe_forward
+21:52:47 say (cute): That feels nice!
+21:52:48 engagement 40 -> 60
+21:52:51 touch: press
+21:52:52 touch: press
+21:52:53 touch: press
+21:52:53 touch: swipe_forward
+21:52:53 already doing touch-pet; ignoring the repeat
+21:52:54 touch: press
+21:52:54 touch: swipe_forward
+21:52:54 already doing touch-pet; ignoring the repeat
+21:52:54 touch: press
+21:52:54 touch: swipe_forward
+21:52:54 already doing touch-pet; ignoring the repeat
+21:52:55 touch: press
+21:52:55 touch: swipe_forward
+21:52:56 touch: press
+21:52:56 touch: swipe_forward
+21:52:56 already doing touch-pet; ignoring the repeat
+21:52:56 say (cute): That feels nice!
+21:52:57 engagement 60 -> 80
+21:52:58 touch: press
+21:52:58 touch: swipe_forward
+21:52:58 already doing touch-pet; ignoring the repeat
+21:52:59 touch: press
+21:52:59 touch: swipe_forward
+21:52:59 already doing touch-pet; ignoring the repeat
+21:52:59 touch: press
+21:53:00 touch: swipe_backward
+21:53:00 already doing touch-pet; ignoring the repeat
+21:53:00 touch: press
+21:53:00 touch: swipe_forward
+21:53:00 already doing touch-pet; ignoring the repeat
+21:53:01 touch: press
+21:53:01 touch: swipe_forward
+21:53:01 already doing touch-pet; ignoring the repeat
+21:53:02 touch: press
+21:53:02 touch: press
+21:53:02 touch: swipe_forward
+21:53:02 already doing touch-pet; ignoring the repeat
+21:53:03 touch: press
+21:53:03 touch: swipe_forward
+21:53:03 already doing touch-pet; ignoring the repeat
+21:53:04 touch: press
+21:53:04 touch: swipe_forward
+21:53:06 say (cute): That feels nice!
+21:53:07 engagement 80 -> 100
+21:53:09 say (cute): I'm full of love!
+21:53:39 battery 100% charging
+21:54:17 heard "it's from" -> -
+21:55:00 second robot connection; replacing the first
+21:55:00 robot connected
+21:55:00 hello: {"device":"stackchan","mic_rate":24000,"speaker_rate":24000}
+21:55:00 battery 100%
+21:55:00 say (cute): Hello! I'm awake.
+21:55:17 robot connected
+21:55:17 hello: {"device":"stackchan","mic_rate":24000,"speaker_rate":24000}
+21:55:30 listening for StackChan on port 8737
+21:55:32 robot connected
+21:55:32 hello: {"device":"stackchan","mic_rate":24000,"speaker_rate":24000}
+21:55:32 battery 100%
+21:55:41 say (cute): George Junior, online!
+21:55:48 touch: press
+21:55:48 touch: swipe_backward
+21:55:55 say (cute): Hee hee, that tickles!
+21:55:56 engagement 0 -> 20
+21:56:01 touch: press
+21:56:01 touch: swipe_backward
+21:56:01 already doing touch-pet; ignoring the repeat
+21:56:02 heard "boring the favorite" -> q-favorite-color
+21:56:02 say (cute): My favorite color is whatever CheerLights says!
+21:56:05 say (cute): Right now it's yellow!
+21:56:10 touch: press
+21:56:10 touch: swipe_forward
+21:56:11 say (cute): That feels nice!
+21:56:12 engagement 20 -> 40
+21:56:18 touch: press
+21:56:18 touch: swipe_forward
+21:56:18 already doing touch-pet; ignoring the repeat
+21:56:22 touch: press
+21:56:22 say (cute): Beep boop!
+21:56:30 heard "how is" -> -
+21:56:32 heard "jarvis smile" -> q-jarvis
+21:56:32 say (jarvis): Tell Dad to talk to his TV.
+21:56:45 heard "cheer lights jarvis" -> q-jarvis
+21:56:45 say (jarvis): Tell Dad to talk to his TV.
+21:56:57 heard "can you smile" -> happy
+21:56:57 say (cute): Happy happy happy!
+21:56:58 engagement 40 -> 60
+21:57:06 touch: press
+21:57:06 touch: swipe_forward
+21:57:08 say (cute): Hee hee, that tickles!
+21:57:09 engagement 60 -> 80
+21:57:12 touch: press
+21:57:22 touch: press
+21:57:22 touch: swipe_forward
+21:57:23 say (cute): I love head pats!
+21:57:25 engagement 80 -> 100
+21:57:27 say (cute): I'm full of love!
+21:58:02 battery 100% charging
+21:58:48 touch: press
+21:58:49 touch: press
+21:58:49 touch: swipe_backward
+21:58:50 touch: press
+21:58:50 touch: swipe_backward
+21:58:50 already doing touch-pet; ignoring the repeat
+21:58:59 say (cute): That feels nice!
+21:59:00 engagement 0 -> 20
+21:59:32 battery 100%
+21:59:33 idle: bored
+21:59:33 say (cute): La la la...
+22:00:03 idle: falling asleep
+22:00:03 say (cute): So sleepy...
+22:00:23 noise woke it (level 0.529, room 0.009)
+22:00:25 say (cute): Mmm, nap time...
+22:00:26 say (cute): I'm awake! Is it morning yet?
+22:00:33 heard "time is it" -> q-time
+22:00:36 heard "what time is it" -> q-time
+22:00:36 already doing q-time; ignoring the repeat
+22:00:37 say (cute, live): It's 10:00.
+22:00:38 say (cute): Almost bedtime!
+22:01:09 idle: bored
+22:01:09 say (cute): Hmmm...
+22:01:15 heard "cheer lights color" -> cheerlights
+22:01:16 CheerLights is yellow (#ffff00)
+22:01:16 say (robot): CheerLights is yellow.
+22:01:22 listening for StackChan on port 8737
+22:01:25 robot connected
+22:01:25 hello: {"device":"stackchan","mic_rate":24000,"speaker_rate":24000}
+22:01:25 say (cute): George Junior, online!
+22:01:29 heard "jarvis" -> q-jarvis
+22:01:29 say (jarvis): Tell Dad to talk to his TV.
+22:01:32 battery 100%
+22:01:45 heard "hello" -> neutral
+22:01:45 say (cute): Hi George!
+22:01:49 heard "what is your name" -> q-name
+22:01:49 say (cute): I'm George Junior! What's your name?
+22:01:51 engagement 0 -> 20
+22:02:00 touch: press
+22:02:00 touch: swipe_backward
+22:02:01 say (cute): Hee hee, that tickles!
+22:02:02 engagement 20 -> 40
+22:02:25 touch: press
+22:02:25 touch: swipe_backward
+22:02:27 say (cute): That feels nice!
+22:02:28 engagement 40 -> 60
+22:02:33 touch: press
+22:02:33 touch: swipe_backward
+22:02:33 already doing touch-pet; ignoring the repeat
+22:02:42 touch: press
+22:02:42 touch: swipe_backward
+22:02:44 say (cute): Ooh, more please!
+22:02:45 engagement 60 -> 80
+22:02:47 touch: press
+22:02:47 touch: swipe_backward
+22:02:47 already doing touch-pet; ignoring the repeat
+22:02:49 touch: press
+22:02:49 touch: swipe_backward
+22:02:49 already doing touch-pet; ignoring the repeat
+22:02:50 touch: press
+22:02:50 touch: swipe_backward
+22:02:50 already doing touch-pet; ignoring the repeat
+22:02:51 touch: press
+22:02:51 touch: swipe_backward
+22:02:53 say (cute): I love head pats!
+22:02:54 engagement 80 -> 100
+22:02:56 say (cute): I'm full of love!
+22:03:02 battery 100% charging
+22:03:05 say (cute): Ahh, that feels good! Thanks for charging me!
+22:03:26 heard "battery" -> q-battery
+22:03:26 say (cute): I'm charging!
+22:03:27 say (cute): My battery is at 100 percent.
+22:03:33 heard "what time is it" -> q-time
+22:03:37 say (cute, live): It's 10 oh 3.
+22:03:38 say (cute): Almost bedtime!
+22:03:44 listening for StackChan on port 8737
+22:03:47 robot connected
+22:03:47 hello: {"device":"stackchan","mic_rate":24000,"speaker_rate":24000}
+22:03:47 say (cute): Hi! I'm back!
+22:03:56 heard "goodnight" -> goodnight
+22:03:56 say (cute): Sweet dreams!
+22:04:02 battery 100% charging
+22:04:04 touch: press
+22:04:04 touch: swipe_backward
+22:04:07 say (cute): That feels nice!
+22:04:08 engagement 0 -> 20
+22:04:14 heard "the morning" -> good-morning
+22:04:14 say (cute): Good morning, George!
+22:04:15 say (cute): Silly, it's nighttime!
+22:04:16 engagement 20 -> 40
+22:04:21 heard "where are you" -> q-where-are-you
+22:04:21 say (cute): I'm in [our state]!
+22:04:24 heard "where you from" -> q-where-from
+22:04:24 say (cute): I'm from Japan! That's where StackChan was born. Now I live here with George!
+22:04:32 heard "what's your name" -> q-name
+22:04:32 say (cute): I'm George Junior! What's your name?
+22:04:32 battery 100%
+22:04:34 engagement 40 -> 60
+22:04:36 heard "george" -> q-george
+22:04:36 say (cute): Nice to meet you, George! We have the same name!
+22:04:38 engagement 60 -> 80
+22:04:46 heard "are you" -> -
+22:04:47 heard "love" (with the last few: "are you love") -> in-love
+22:04:47 say (cute): Aww, I love you!
+22:04:48 engagement 80 -> 100
+22:04:50 say (cute): I'm full of love!
+22:05:02 battery 100% charging
+22:05:07 say (cute): Best party ever!
+22:05:19 heard "is like do the" -> -
+22:05:25 heard "kettle do the" -> steaming
+22:05:25 say (cute): Hmph! I'm steaming!
+22:05:57 idle: bored
+22:05:57 say (cute): Is anybody there?
+22:06:02 battery 100%
+22:06:27 idle: falling asleep
+22:06:27 say (cute): So sleepy...
+22:06:41 touch: press
+22:06:43 say (cute): Yawn... big stretch!
+22:06:45 say (cute): I'm awake! Is it morning yet?
+22:06:52 heard "junior" -> -
+22:06:56 heard "george junior" -> q-my-name
+22:06:56 say (cute): That's me!
+22:06:56 engagement 0 -> 20
+22:07:29 idle: bored
+22:07:29 say (cute): La la la...
+22:07:43 listening for StackChan on port 8737
+22:07:45 robot connected
+22:07:45 hello: {"device":"stackchan","mic_rate":24000,"speaker_rate":24000}
+22:07:45 say (cute): George Junior, online!
+22:08:02 battery 100%
+22:08:05 heard "jarvis" -> q-jarvis
+22:08:05 say (jarvis): Tell Dad to talk to his TV.
+22:08:38 idle: bored
+22:08:38 say (cute): Is anybody there?
+22:08:50 heard "george junior" -> q-george
+22:08:50 say (cute): Nice to meet you, George! We have the same name!
+22:08:53 engagement 0 -> 20
+22:09:11 heard "it's alive" -> alive
+22:09:12 say (robot): Power surge. Systems online.
+22:09:18 say (cute): It's alive! It's alive!
+22:09:33 battery 100% charging
+22:09:37 touch: press
+22:09:37 touch: swipe_backward
+22:09:38 say (cute): Ooh, more please!
+22:09:39 engagement 20 -> 40
+22:09:41 touch: press
+22:09:41 touch: swipe_forward
+22:09:41 already doing touch-pet; ignoring the repeat
+22:09:57 heard "jarvis" -> q-jarvis
+22:09:57 say (jarvis): Tell Dad to talk to his TV.
+22:10:02 touch: press
+22:10:02 battery 100%
+22:10:03 heard "snowing" -> -
+22:10:03 say (cute): Boop to you too!
+22:10:03 touch: swipe_backward
+22:10:05 say (cute): That feels nice!
+22:10:06 engagement 40 -> 60
+22:10:23 heard "is it need is hey" -> -
+22:10:26 heard "what's name is" (with the last few: "is it need is hey what's name is") -> q-name
+22:10:26 say (cute): I'm George Junior! What's your name?
+22:10:27 engagement 60 -> 80
+22:10:32 heard "where are you from" -> q-where-from
+22:10:32 say (cute): I'm from Japan! That's where StackChan was born. Now I live here with George!
+22:10:48 heard "what your name" -> q-name
+22:10:48 say (cute): I'm George Junior! What's your name?
+22:10:49 engagement 80 -> 100
+22:10:51 say (cute): I'm full of love!
+22:11:08 say (cute): Best party ever!
+22:11:17 heard "dance party mad" -> q-dance-party
+22:11:18 say (cute): Dance party!
+22:11:27 say (cute): Wheee!
+22:11:49 heard "where" -> -
+22:11:54 heard "good" -> -
+22:11:58 idle: bored
+22:11:58 say (cute): So quiet...
+22:12:03 battery 99%
+22:12:04 heard "cheer" -> -
+22:12:04 touch: press
+22:12:05 say (cute): Boop to you too!
+22:12:18 heard "what's your name" -> q-name
+22:12:18 say (cute): I'm George Junior! What's your name?
+22:12:19 engagement 0 -> 20
+22:12:24 heard "is george" -> q-george
+22:12:24 say (cute): Nice to meet you, George! We have the same name!
+22:12:26 engagement 20 -> 40
+22:12:29 heard "are you from" -> q-where-from
+22:12:29 say (cute): I'm from Japan! That's where StackChan was born. Now I live here with George!
+22:12:38 heard "where are you" -> q-where-are-you
+22:12:38 say (cute): I'm in [our state]!
+22:12:47 heard "cheer lights" -> cheerlights
+22:12:48 CheerLights is yellow (#ffff00)
+22:12:48 say (robot): CheerLights is yellow.
+22:13:01 heard "what's the cheer lights color" -> cheerlights
+22:13:02 CheerLights is yellow (#ffff00)
+22:13:02 say (robot): CheerLights is yellow.
+22:13:06 touch: press
+22:13:06 touch: swipe_backward
+22:13:07 say (cute): I love head pats!
+22:13:08 engagement 40 -> 60
+22:13:12 touch: press
+22:13:12 touch: swipe_backward
+22:13:12 already doing touch-pet; ignoring the repeat
+22:13:16 touch: press
+22:13:16 touch: swipe_backward
+22:13:17 say (cute): Hee hee, that tickles!
+22:13:19 engagement 60 -> 80
+22:13:23 touch: press
+22:13:23 touch: swipe_backward
+22:13:23 already doing touch-pet; ignoring the repeat
+22:13:24 touch: press
+22:13:24 touch: swipe_backward
+22:13:24 already doing touch-pet; ignoring the repeat
+22:13:28 touch: press
+22:13:28 touch: swipe_backward
+22:13:29 say (cute): I love head pats!
+22:13:30 engagement 80 -> 100
+22:13:32 say (cute): I'm full of love!
+22:13:33 battery 98%
+22:13:58 say (cute): Best party ever!
+22:14:13 heard "goodnight" -> goodnight
+22:14:13 say (cute): Good night!
+22:14:17 noise woke it (level 0.064, room 0.002)
+22:14:19 heard "it's alive" -> alive
+22:14:19 still waking up; ignoring alive
+22:14:19 say (cute): Yaaawn...
+22:14:19 say (cute): I'm awake! Is it morning yet?
+22:14:25 heard "it's alive" -> alive
+22:14:25 still waking up; ignoring alive
+22:14:29 heard "it's alive" -> alive
+22:14:30 say (robot): Power surge. Systems online.
+22:14:33 battery 97%
+22:14:36 say (cute): It's alive! It's alive!
+22:14:47 heard "how me" -> -
+22:15:00 heard "where do you come to" -> -
+22:15:01 touch: press
+22:15:01 say (cute): Hey, that's my head!
+22:15:09 touch: press
+22:15:10 say (cute): Boop!
+22:15:23 heard "what's your battery love old" -> q-battery
+22:15:23 say (cute): My battery is at 97 percent.
+22:15:25 say (cute): I feel great!
+22:15:57 idle: bored
+22:15:57 say (cute): Is anybody there?
+22:16:03 battery 96%
+22:16:15 touch: press
+22:16:15 touch: swipe_backward
+22:16:17 say (cute): Hee hee, that tickles!
+22:16:18 engagement 0 -> 20
+22:16:47 heard "are you" -> -
+22:16:49 heard "like to your battery" (with the last few: "are you like to your battery") -> q-likes
+22:16:49 say (cute): I like stickers, CheerLights, and you!
+22:16:52 engagement 20 -> 40
+22:16:55 heard "are you to" -> -
+22:17:00 heard "what's your battery" -> q-battery
+22:17:00 say (cute): My battery is at 96 percent.
+22:17:02 say (cute): I feel great!
+22:17:03 battery 95% charging
+22:17:20 heard "goodnight" -> goodnight
+22:17:20 say (cute): Sweet dreams!
+22:17:53 noise woke it (level 0.105, room 0.009)
+22:17:55 say (cute): Mmm, what a good nap!
+22:17:56 say (cute): I'm awake! Is it morning yet?
+22:18:09 heard "night" -> goodnight
+22:18:09 say (cute): Nighty night!
+22:18:36 heard "color" -> -
+22:18:42 heard "color" -> -
+22:18:51 heard "today" -> q-day
+22:18:57 say (cute, live): Today is Wednesday, November 25th!
+22:19:14 heard "what's your battery" -> q-battery
+22:19:14 say (cute): I'm charging!
+22:19:15 say (cute): My battery is at 95 percent.
+22:19:33 battery 96%
+22:19:41 touch: press
+22:19:41 touch: swipe_backward
+22:19:42 say (cute): Ooh, more please!
+22:19:44 engagement 0 -> 20
+22:19:49 heard "battery" -> q-battery
+22:19:49 say (cute): My battery is at 96 percent.
+22:19:51 say (cute): I feel great!

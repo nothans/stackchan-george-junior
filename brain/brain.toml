@@ -1,0 +1,34 @@
+# StackChan brain settings (the voices are in voice.toml).
+#
+# Put your own values in brain.local.toml next to this file, under the same [section] names.
+# It is read on top of this one, deploy.sh copies it to the Pi, and .gitignore keeps it out of git.
+# Names and words are read when the service starts; the weather location is read on every question.
+
+[names]
+robot = "George Junior"   # what it calls itself: "I'm George Junior! What's your name?"
+kid = "George"            # who it talks to: "Hi George!", "Good night, George!"
+gift_from = "Mister Roy"  # "Who made you?" ... "And Mister Roy gave me to you!"
+meet_kid = "Nice to meet you, George! We have the same name!"  # when someone says their name
+where_am_i = "I'm right here at home!"                          # "Where are you?"
+
+# What it listens for. Vosk's small model only hears words in its vocabulary, so a name it does not
+# know can never match: check with `uv run --script stackchan_brain.py --check` on the Pi.
+robot_heard = ["george junior", "george jr", "hey george junior", "junior"]
+kid_heard = ["my name is george", "i'm george", "i am george", "george"]
+
+[listen]
+port = 8737
+# The Vosk model folder (deploy.sh downloads this one if it is missing, about 40 MB)
+vosk_model = "~/stackchan/vosk-model-small-en-us-0.15"
+
+[weather]
+# City-level location for "What's the weather?" (Open-Meteo, free, no account or key).
+# Find yours at https://open-meteo.com/en/docs (search your city) and put it in brain.local.toml:
+#   latitude = 35.68
+#   longitude = 139.69
+units = "fahrenheit"      # or "celsius"
+
+[cable82]
+# "Jarvis, tell Dad" puts JARVIS on a CABLE 82 retro TV channel (github.com/nothans/cable-82)
+# with POST /api/jarvis. Empty leaves JARVIS out: no words listened for, no espeak-ng needed.
+url = ""
